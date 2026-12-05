@@ -1,80 +1,16 @@
 {
-  "detected_at": "2026-12-04T19:29:30.082Z",
-  "added": [
-    {
-      "kid": "ryman",
-      "date": "2027-01-03",
-      "time": "1:45 PM",
-      "end": "2:45 PM",
-      "home": true,
-      "opp": "Squirt Adams Saints at Squirt Adams Outlaws",
-      "field": "Independence Community Ice"
-    },
-    {
-      "kid": "ryman",
-      "date": "2027-01-03",
-      "time": "7:00 AM",
-      "end": "8:00 AM",
-      "home": true,
-      "opp": "Squirt Adams Saints at Squirt Adams Carriage Club",
-      "field": "Carriage Club Kansas City"
-    },
-    {
-      "kid": "ryman",
-      "date": "2027-01-17",
-      "time": "8:55 AM",
-      "end": "9:55 AM",
-      "home": true,
-      "opp": "Squirt Adams Stars at Squirt Adams Saints",
-      "field": "Line Creek Community Center and Ice Arena"
-    },
-    {
-      "kid": "ryman",
-      "date": "2027-01-31",
-      "time": "9:20 AM",
-      "end": "10:20 AM",
-      "home": true,
-      "opp": "Squirt Adams Saints at Squirt Adams Icehawks 1",
-      "field": "AdventHealth Sports Park at Bluhawk"
-    },
-    {
-      "kid": "ryman",
-      "date": "2027-02-07",
-      "time": "7:00 AM",
-      "end": "8:00 AM",
-      "home": true,
-      "opp": "Squirt Adams Saints at Squirt Adams Icehawks 2",
-      "field": "AdventHealth Sports Park at Bluhawk"
-    },
-    {
-      "kid": "ryman",
-      "date": "2027-02-13",
-      "time": "11:30 AM",
-      "end": "12:30 PM",
-      "home": true,
-      "opp": "Squirt Adams Outlaws at Squirt Adams Saints",
-      "field": "Line Creek Community Center and Ice Arena"
-    },
-    {
-      "kid": "ryman",
-      "date": "2027-02-14",
-      "time": "1:45 PM",
-      "end": "2:45 PM",
-      "home": true,
-      "opp": "Squirt Adams Icehawks 1 at Squirt Adams Saints",
-      "field": "Line Creek Community Center and Ice Arena"
-    },
-    {
-      "kid": "ryman",
-      "date": "2027-02-20",
-      "time": "10:30 AM",
-      "end": "11:30 AM",
-      "home": true,
-      "opp": "Squirt Adams Saints at Squirt Adams Stars",
-      "field": "Kansas City Ice Center and Pavilion"
-    }
-  ],
+  "detected_at": "2026-12-05T04:07:10.404Z",
+  "added": [],
   "removed": [
+    {
+      "kid": "parker",
+      "date": "2026-09-04",
+      "time": "7:30 PM",
+      "end": "8:30 PM",
+      "home": true,
+      "opp": "Thunder Baseball (Fall '26)",
+      "field": "1501 N 90th St, Kansas City KS"
+    },
     {
       "kid": "nora-volleyball",
       "date": "2026-09-12",
