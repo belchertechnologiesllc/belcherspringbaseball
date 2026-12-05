@@ -1,15 +1,15 @@
 {
-  "detected_at": "2026-12-05T04:07:10.404Z",
+  "detected_at": "2026-12-05T18:59:16.664Z",
   "added": [],
   "removed": [
     {
       "kid": "parker",
-      "date": "2026-09-04",
-      "time": "7:30 PM",
-      "end": "8:30 PM",
+      "date": "2026-09-05",
+      "time": "12:00 PM",
+      "end": "1:00 PM",
       "home": true,
-      "opp": "Thunder Baseball (Fall '26)",
-      "field": "1501 N 90th St, Kansas City KS"
+      "opp": "11u Millhouse Pirates",
+      "field": "16050 Long Ball Street, Parkville MO"
     },
     {
       "kid": "nora-volleyball",
