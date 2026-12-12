@@ -1,223 +1,6 @@
 {
-  "detected_at": "2026-12-12T17:49:54.623Z",
-  "added": [
-    {
-      "kid": "parker-basketball",
-      "date": "2027-01-09",
-      "time": "12:30 PM",
-      "end": "1:30 PM",
-      "home": true,
-      "opp": "Willis",
-      "field": "Heritage Middle School - HMS North Gym"
-    },
-    {
-      "kid": "dawson-basketball",
-      "date": "2027-01-09",
-      "time": "4:30 PM",
-      "end": "5:30 PM",
-      "home": true,
-      "opp": "Raptors",
-      "field": "Lillian Schumacher Elementary School  - LSES Court B"
-    },
-    {
-      "kid": "twins-basketball",
-      "date": "2027-01-09",
-      "time": "6:30 PM",
-      "end": "7:30 PM",
-      "home": true,
-      "opp": "Enayati",
-      "field": "Lillian Schumacher Elementary School  - LSES Court A"
-    },
-    {
-      "kid": "dawson-basketball",
-      "date": "2027-01-16",
-      "time": "1:30 PM",
-      "end": "2:30 PM",
-      "home": true,
-      "opp": "Million",
-      "field": "Lillian Schumacher Elementary School  - LSES Court B"
-    },
-    {
-      "kid": "parker-basketball",
-      "date": "2027-01-16",
-      "time": "1:30 PM",
-      "end": "2:30 PM",
-      "home": true,
-      "opp": "Rogers",
-      "field": "Heritage Middle School - HMS North Gym"
-    },
-    {
-      "kid": "twins-basketball",
-      "date": "2027-01-16",
-      "time": "12:30 PM",
-      "end": "1:30 PM",
-      "home": true,
-      "opp": "Mud Dogs",
-      "field": "Lillian Schumacher Elementary School  - LSES Court A"
-    },
-    {
-      "kid": "twins-basketball",
-      "date": "2027-01-23",
-      "time": "2:30 PM",
-      "end": "3:30 PM",
-      "home": true,
-      "opp": "Dobyns",
-      "field": "Lillian Schumacher Elementary School  - LSES Court A"
-    },
-    {
-      "kid": "dawson-basketball",
-      "date": "2027-01-23",
-      "time": "6:30 PM",
-      "end": "7:30 PM",
-      "home": true,
-      "opp": "Million",
-      "field": "Lillian Schumacher Elementary School  - LSES Court B"
-    },
-    {
-      "kid": "parker-basketball",
-      "date": "2027-01-30",
-      "time": "1:30 PM",
-      "end": "2:30 PM",
-      "home": true,
-      "opp": "Liberty Devils",
-      "field": "Heritage Middle School - HMS North Gym"
-    },
-    {
-      "kid": "parker-basketball",
-      "date": "2027-01-30",
-      "time": "12:30 PM",
-      "end": "1:30 PM",
-      "home": true,
-      "opp": "KC Pickles",
-      "field": "Heritage Middle School - HMS North Gym"
-    },
-    {
-      "kid": "dawson-basketball",
-      "date": "2027-01-30",
-      "time": "5:30 PM",
-      "end": "6:30 PM",
-      "home": true,
-      "opp": "Million",
-      "field": "Lillian Schumacher Elementary School  - LSES Court B"
-    },
-    {
-      "kid": "twins-basketball",
-      "date": "2027-01-30",
-      "time": "6:30 PM",
-      "end": "7:30 PM",
-      "home": true,
-      "opp": "Enayati",
-      "field": "Lillian Schumacher Elementary School  - LSES Court A"
-    },
-    {
-      "kid": "parker-basketball",
-      "date": "2027-02-06",
-      "time": "11:30 AM",
-      "end": "12:30 PM",
-      "home": true,
-      "opp": "Rogers",
-      "field": "Heritage Middle School - HMS North Gym"
-    },
-    {
-      "kid": "twins-basketball",
-      "date": "2027-02-06",
-      "time": "4:30 PM",
-      "end": "5:30 PM",
-      "home": true,
-      "opp": "Hornbeck",
-      "field": "Lillian Schumacher Elementary School  - LSES Court A"
-    },
-    {
-      "kid": "twins-basketball",
-      "date": "2027-02-13",
-      "time": "12:30 PM",
-      "end": "1:30 PM",
-      "home": true,
-      "opp": "Enayati",
-      "field": "Lillian Schumacher Elementary School  - LSES Court A"
-    },
-    {
-      "kid": "parker-basketball",
-      "date": "2027-02-13",
-      "time": "3:30 PM",
-      "end": "4:30 PM",
-      "home": true,
-      "opp": "Rogers",
-      "field": "Heritage Middle School - HMS North Gym"
-    },
-    {
-      "kid": "dawson-basketball",
-      "date": "2027-02-13",
-      "time": "5:30 PM",
-      "end": "6:30 PM",
-      "home": true,
-      "opp": "Ice Breakers",
-      "field": "Lillian Schumacher Elementary School  - LSES Court B"
-    },
-    {
-      "kid": "dawson-basketball",
-      "date": "2027-02-13",
-      "time": "6:30 PM",
-      "end": "7:30 PM",
-      "home": true,
-      "opp": "Williamson",
-      "field": "Lillian Schumacher Elementary School  - LSES Court B"
-    },
-    {
-      "kid": "twins-basketball",
-      "date": "2027-02-20",
-      "time": "2:30 PM",
-      "end": "3:30 PM",
-      "home": true,
-      "opp": "Thunder",
-      "field": "Lillian Schumacher Elementary School  - LSES Court A"
-    },
-    {
-      "kid": "dawson-basketball",
-      "date": "2027-02-20",
-      "time": "3:30 PM",
-      "end": "4:30 PM",
-      "home": true,
-      "opp": "Million",
-      "field": "Lillian Schumacher Elementary School  - LSES Court B"
-    },
-    {
-      "kid": "parker-basketball",
-      "date": "2027-02-20",
-      "time": "3:30 PM",
-      "end": "4:30 PM",
-      "home": true,
-      "opp": "Exploding Kittens",
-      "field": "Heritage Middle School - HMS North Gym"
-    },
-    {
-      "kid": "dawson-basketball",
-      "date": "2027-02-27",
-      "time": "10:30 AM",
-      "end": "11:30 AM",
-      "home": true,
-      "opp": "Chapman",
-      "field": "Lillian Schumacher Elementary School  - LSES Court B"
-    },
-    {
-      "kid": "parker-basketball",
-      "date": "2027-02-27",
-      "time": "2:30 PM",
-      "end": "3:30 PM",
-      "home": true,
-      "opp": "Rogers",
-      "field": "Heritage Middle School - HMS North Gym"
-    },
-    {
-      "kid": "twins-basketball",
-      "date": "2027-02-27",
-      "time": "4:30 PM",
-      "end": "5:30 PM",
-      "home": true,
-      "opp": "Enayati",
-      "field": "Lillian Schumacher Elementary School  - LSES Court A"
-    }
-  ],
+  "detected_at": "2026-12-12T17:51:07.012Z",
+  "added": [],
   "removed": [
     {
       "kid": "nora-volleyball",
@@ -510,5 +293,406 @@
       "field": "The Landing · Liberty Parks & Rec"
     }
   ],
-  "modified": []
+  "modified": [
+    {
+      "old": {
+        "kid": "dawson-basketball",
+        "date": "2027-01-09",
+        "time": "4:30 PM",
+        "end": "5:30 PM",
+        "home": true,
+        "opp": "Raptors",
+        "field": "Lillian Schumacher Elementary School  - LSES Court B"
+      },
+      "new": {
+        "kid": "dawson-basketball",
+        "date": "2027-01-09",
+        "time": "4:30 PM",
+        "end": "5:30 PM",
+        "home": true,
+        "opp": "Raptors",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      }
+    },
+    {
+      "old": {
+        "kid": "twins-basketball",
+        "date": "2027-01-09",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": true,
+        "opp": "Enayati",
+        "field": "Lillian Schumacher Elementary School  - LSES Court A"
+      },
+      "new": {
+        "kid": "twins-basketball",
+        "date": "2027-01-09",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": false,
+        "opp": "Pense",
+        "field": "Lillian Schumacher Elementary School - LSES Court A"
+      }
+    },
+    {
+      "old": {
+        "kid": "dawson-basketball",
+        "date": "2027-01-16",
+        "time": "1:30 PM",
+        "end": "2:30 PM",
+        "home": true,
+        "opp": "Million",
+        "field": "Lillian Schumacher Elementary School  - LSES Court B"
+      },
+      "new": {
+        "kid": "dawson-basketball",
+        "date": "2027-01-16",
+        "time": "1:30 PM",
+        "end": "2:30 PM",
+        "home": false,
+        "opp": "Bones",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      }
+    },
+    {
+      "old": {
+        "kid": "parker-basketball",
+        "date": "2027-01-16",
+        "time": "1:30 PM",
+        "end": "2:30 PM",
+        "home": true,
+        "opp": "Rogers",
+        "field": "Heritage Middle School - HMS North Gym"
+      },
+      "new": {
+        "kid": "parker-basketball",
+        "date": "2027-01-16",
+        "time": "1:30 PM",
+        "end": "2:30 PM",
+        "home": false,
+        "opp": "Exploding Kittens",
+        "field": "Heritage Middle School - HMS North Gym"
+      }
+    },
+    {
+      "old": {
+        "kid": "twins-basketball",
+        "date": "2027-01-16",
+        "time": "12:30 PM",
+        "end": "1:30 PM",
+        "home": true,
+        "opp": "Mud Dogs",
+        "field": "Lillian Schumacher Elementary School  - LSES Court A"
+      },
+      "new": {
+        "kid": "twins-basketball",
+        "date": "2027-01-16",
+        "time": "12:30 PM",
+        "end": "1:30 PM",
+        "home": true,
+        "opp": "Mud Dogs",
+        "field": "Lillian Schumacher Elementary School - LSES Court A"
+      }
+    },
+    {
+      "old": {
+        "kid": "twins-basketball",
+        "date": "2027-01-23",
+        "time": "2:30 PM",
+        "end": "3:30 PM",
+        "home": true,
+        "opp": "Dobyns",
+        "field": "Lillian Schumacher Elementary School  - LSES Court A"
+      },
+      "new": {
+        "kid": "twins-basketball",
+        "date": "2027-01-23",
+        "time": "2:30 PM",
+        "end": "3:30 PM",
+        "home": true,
+        "opp": "Dobyns",
+        "field": "Lillian Schumacher Elementary School - LSES Court A"
+      }
+    },
+    {
+      "old": {
+        "kid": "dawson-basketball",
+        "date": "2027-01-23",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": true,
+        "opp": "Million",
+        "field": "Lillian Schumacher Elementary School  - LSES Court B"
+      },
+      "new": {
+        "kid": "dawson-basketball",
+        "date": "2027-01-23",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": false,
+        "opp": "Penguins",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      }
+    },
+    {
+      "old": {
+        "kid": "dawson-basketball",
+        "date": "2027-01-30",
+        "time": "5:30 PM",
+        "end": "6:30 PM",
+        "home": true,
+        "opp": "Million",
+        "field": "Lillian Schumacher Elementary School  - LSES Court B"
+      },
+      "new": {
+        "kid": "dawson-basketball",
+        "date": "2027-01-30",
+        "time": "5:30 PM",
+        "end": "6:30 PM",
+        "home": false,
+        "opp": "Wettstein",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      }
+    },
+    {
+      "old": {
+        "kid": "twins-basketball",
+        "date": "2027-01-30",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": true,
+        "opp": "Enayati",
+        "field": "Lillian Schumacher Elementary School  - LSES Court A"
+      },
+      "new": {
+        "kid": "twins-basketball",
+        "date": "2027-01-30",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": false,
+        "opp": "Eagles",
+        "field": "Lillian Schumacher Elementary School - LSES Court A"
+      }
+    },
+    {
+      "old": {
+        "kid": "parker-basketball",
+        "date": "2027-02-06",
+        "time": "11:30 AM",
+        "end": "12:30 PM",
+        "home": true,
+        "opp": "Rogers",
+        "field": "Heritage Middle School - HMS North Gym"
+      },
+      "new": {
+        "kid": "parker-basketball",
+        "date": "2027-02-06",
+        "time": "11:30 AM",
+        "end": "12:30 PM",
+        "home": false,
+        "opp": "Carter",
+        "field": "Heritage Middle School - HMS North Gym"
+      }
+    },
+    {
+      "old": {
+        "kid": "twins-basketball",
+        "date": "2027-02-06",
+        "time": "4:30 PM",
+        "end": "5:30 PM",
+        "home": true,
+        "opp": "Hornbeck",
+        "field": "Lillian Schumacher Elementary School  - LSES Court A"
+      },
+      "new": {
+        "kid": "twins-basketball",
+        "date": "2027-02-06",
+        "time": "4:30 PM",
+        "end": "5:30 PM",
+        "home": true,
+        "opp": "Hornbeck",
+        "field": "Lillian Schumacher Elementary School - LSES Court A"
+      }
+    },
+    {
+      "old": {
+        "kid": "twins-basketball",
+        "date": "2027-02-13",
+        "time": "12:30 PM",
+        "end": "1:30 PM",
+        "home": true,
+        "opp": "Enayati",
+        "field": "Lillian Schumacher Elementary School  - LSES Court A"
+      },
+      "new": {
+        "kid": "twins-basketball",
+        "date": "2027-02-13",
+        "time": "12:30 PM",
+        "end": "1:30 PM",
+        "home": false,
+        "opp": "Pirates",
+        "field": "Lillian Schumacher Elementary School - LSES Court A"
+      }
+    },
+    {
+      "old": {
+        "kid": "parker-basketball",
+        "date": "2027-02-13",
+        "time": "3:30 PM",
+        "end": "4:30 PM",
+        "home": true,
+        "opp": "Rogers",
+        "field": "Heritage Middle School - HMS North Gym"
+      },
+      "new": {
+        "kid": "parker-basketball",
+        "date": "2027-02-13",
+        "time": "3:30 PM",
+        "end": "4:30 PM",
+        "home": false,
+        "opp": "Miller",
+        "field": "Heritage Middle School - HMS North Gym"
+      }
+    },
+    {
+      "old": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-13",
+        "time": "5:30 PM",
+        "end": "6:30 PM",
+        "home": true,
+        "opp": "Ice Breakers",
+        "field": "Lillian Schumacher Elementary School  - LSES Court B"
+      },
+      "new": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-13",
+        "time": "5:30 PM",
+        "end": "6:30 PM",
+        "home": true,
+        "opp": "Ice Breakers",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      }
+    },
+    {
+      "old": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-13",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": true,
+        "opp": "Williamson",
+        "field": "Lillian Schumacher Elementary School  - LSES Court B"
+      },
+      "new": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-13",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": true,
+        "opp": "Williamson",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      }
+    },
+    {
+      "old": {
+        "kid": "twins-basketball",
+        "date": "2027-02-20",
+        "time": "2:30 PM",
+        "end": "3:30 PM",
+        "home": true,
+        "opp": "Thunder",
+        "field": "Lillian Schumacher Elementary School  - LSES Court A"
+      },
+      "new": {
+        "kid": "twins-basketball",
+        "date": "2027-02-20",
+        "time": "2:30 PM",
+        "end": "3:30 PM",
+        "home": true,
+        "opp": "Thunder",
+        "field": "Lillian Schumacher Elementary School - LSES Court A"
+      }
+    },
+    {
+      "old": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-20",
+        "time": "3:30 PM",
+        "end": "4:30 PM",
+        "home": true,
+        "opp": "Million",
+        "field": "Lillian Schumacher Elementary School  - LSES Court B"
+      },
+      "new": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-20",
+        "time": "3:30 PM",
+        "end": "4:30 PM",
+        "home": false,
+        "opp": "Tsunami",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      }
+    },
+    {
+      "old": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-27",
+        "time": "10:30 AM",
+        "end": "11:30 AM",
+        "home": true,
+        "opp": "Chapman",
+        "field": "Lillian Schumacher Elementary School  - LSES Court B"
+      },
+      "new": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-27",
+        "time": "10:30 AM",
+        "end": "11:30 AM",
+        "home": true,
+        "opp": "Chapman",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      }
+    },
+    {
+      "old": {
+        "kid": "parker-basketball",
+        "date": "2027-02-27",
+        "time": "2:30 PM",
+        "end": "3:30 PM",
+        "home": true,
+        "opp": "Rogers",
+        "field": "Heritage Middle School - HMS North Gym"
+      },
+      "new": {
+        "kid": "parker-basketball",
+        "date": "2027-02-27",
+        "time": "2:30 PM",
+        "end": "3:30 PM",
+        "home": false,
+        "opp": "Willis",
+        "field": "Heritage Middle School - HMS North Gym"
+      }
+    },
+    {
+      "old": {
+        "kid": "twins-basketball",
+        "date": "2027-02-27",
+        "time": "4:30 PM",
+        "end": "5:30 PM",
+        "home": true,
+        "opp": "Enayati",
+        "field": "Lillian Schumacher Elementary School  - LSES Court A"
+      },
+      "new": {
+        "kid": "twins-basketball",
+        "date": "2027-02-27",
+        "time": "4:30 PM",
+        "end": "5:30 PM",
+        "home": false,
+        "opp": "Shooters",
+        "field": "Lillian Schumacher Elementary School - LSES Court A"
+      }
+    }
+  ]
 }
