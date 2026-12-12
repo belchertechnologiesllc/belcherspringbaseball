@@ -1,25 +1,15 @@
 {
-  "detected_at": "2026-12-11T03:57:31.684Z",
-  "added": [
-    {
-      "kid": "ryman",
-      "date": "2027-02-14",
-      "time": "12:00 PM",
-      "end": "1:00 PM",
-      "home": true,
-      "opp": "Squirt Adams Icehawks 1 at Squirt Adams Saints",
-      "field": "Line Creek Community Center and Ice Arena"
-    }
-  ],
+  "detected_at": "2026-12-12T03:48:24.095Z",
+  "added": [],
   "removed": [
     {
       "kid": "cameron",
-      "date": "2026-09-10",
+      "date": "2026-09-11",
       "time": "7:00 PM",
-      "end": "8:00 PM",
+      "end": "8:45 PM",
       "home": true,
-      "opp": "KC Natives 12U",
-      "field": "1 Royal Way, Kansas City MO"
+      "opp": "KC Prodigy Wilhoite 12U",
+      "field": "15900 Long Ball St, Parkville MO"
     },
     {
       "kid": "nora-volleyball",
@@ -310,15 +300,6 @@
       "home": false,
       "opp": "Ducks",
       "field": "The Landing · Liberty Parks & Rec"
-    },
-    {
-      "kid": "ryman",
-      "date": "2027-02-14",
-      "time": "1:45 PM",
-      "end": "2:45 PM",
-      "home": true,
-      "opp": "Squirt Adams Icehawks 1 at Squirt Adams Saints",
-      "field": "Line Creek Community Center and Ice Arena"
     }
   ],
   "modified": []
