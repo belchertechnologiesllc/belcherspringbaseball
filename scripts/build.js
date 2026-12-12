@@ -63,18 +63,21 @@ const GC_FEEDS = [
     label: 'Preston & Grayson',
     team:  'Liberty Parks & Rec 1st Grade',
     url:   'http://tmsdln.com/3wdss', // TeamSideline iCal short link (redirects to calendar.teamsideline.com/ical)
+    inferTeam: true,
   },
   {
     kid:   'dawson-basketball',
     label: 'Dawson',
     team:  'Liberty Parks & Rec',
     url:   'http://tmsdln.com/3wdsd', // TeamSideline iCal short link (redirects to calendar.teamsideline.com/ical)
+    inferTeam: true,
   },
   {
     kid:   'parker-basketball',
     label: 'Parker',
     team:  'Liberty Parks & Rec',
     url:   'http://tmsdln.com/3wdqs', // TeamSideline iCal short link (redirects to calendar.teamsideline.com/ical)
+    inferTeam: true,
   },
 ];
 
@@ -360,10 +363,35 @@ function parseGCiCal(icsText, kid) {
       home = !/@/.test(summary.slice(0, summary.search(/vs\.|@/i)));
     }
 
-    games.push({ kid, date: dateKey, time: timeFormatted, end: endFormatted, home, opp, field: location });
+    games.push({ kid, date: dateKey, time: timeFormatted, end: endFormatted, home, opp, field: location.replace(/\s{2,}/g, ' '), _summary: summary });
   }
 
   return games;
+}
+
+// ── TeamSideline titles name both teams ("A vs B" / "A @ B"); our team is ─────
+// the name that appears in every game. Set opp/home from that.
+function fixOwnTeam(games, label) {
+  const split = t => {
+    const m = t.match(/^(?:[^:]*:\s*)?(.+?)\s+(vs\.?|@|at)\s+(.+)$/i);
+    return m ? { a: m[1].trim(), sep: m[2].toLowerCase(), b: m[3].trim() } : null;
+  };
+  const counts = {};
+  for (const g of games) {
+    const p = split(g._summary || '');
+    if (p) [p.a, p.b].forEach(n => counts[n] = (counts[n] || 0) + 1);
+  }
+  const ours = Object.entries(counts).sort((x, y) => y[1] - x[1])[0]?.[0];
+  console.log(`  ${label}: own team in titles = ${ours || '(unknown)'}`);
+  if (!ours) return;
+  for (const g of games) {
+    const p = split(g._summary || '');
+    if (!p) continue;
+    const away = p.sep !== 'vs' && p.sep !== 'vs.';
+    if (p.a === ours) { g.opp = p.b; g.home = !away; }      // "Ours vs Them" = home, "Ours @ Them" = away
+    else if (p.b === ours) { g.opp = p.a; g.home = away; }  // "Them vs Ours" = away, "Them @ Ours" = home
+    console.log(`    ${g.date} ${g.time} "${g._summary}" -> ${g.home ? 'home' : 'away'} vs ${g.opp}`);
+  }
 }
 
 // ── Main ──────────────────────────────────────────────────────────────────────
@@ -394,6 +422,8 @@ async function main() {
     try {
       const ics   = await fetchUrl(feed.url);
       const games = parseGCiCal(ics, feed.kid);
+      if (feed.inferTeam) fixOwnTeam(games, feed.label);
+      games.forEach(g => delete g._summary);
       console.log(`  → ${games.length} games`);
       if (games.length === 0) {
         // Log first 300 chars of feed for debugging
