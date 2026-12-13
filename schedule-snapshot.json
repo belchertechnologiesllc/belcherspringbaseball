@@ -18,24 +18,6 @@
     "field": "Platte Ridge Park Field 1 · Platte City MO"
   },
   {
-    "kid": "cameron",
-    "date": "2026-09-12",
-    "time": "4:00 PM",
-    "end": "5:45 PM",
-    "home": true,
-    "opp": "12U Icemen Wallraff",
-    "field": "1501 N 90th St, Kansas City KS"
-  },
-  {
-    "kid": "parker",
-    "date": "2026-09-12",
-    "time": "4:00 PM",
-    "end": "5:45 PM",
-    "home": true,
-    "opp": "11U Icemen Gominsky",
-    "field": "1501 N 90th St, Kansas City KS"
-  },
-  {
     "kid": "navy-football",
     "date": "2026-09-12",
     "time": "8:00 AM",
@@ -43,15 +25,6 @@
     "home": true,
     "opp": "Smithville 1A",
     "field": "Platte Ridge Park Field 1 · Platte City MO"
-  },
-  {
-    "kid": "parker",
-    "date": "2026-09-12",
-    "time": "8:00 PM",
-    "end": "9:45 PM",
-    "home": true,
-    "opp": "KC Scrappers 10U",
-    "field": "1501 N 90th St, Kansas City KS"
   },
   {
     "kid": "cameron",
