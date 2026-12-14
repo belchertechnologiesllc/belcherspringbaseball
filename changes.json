@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-13T02:25:48.740Z",
+  "detected_at": "2026-12-14T02:13:31.216Z",
   "added": [],
   "removed": [
     {
@@ -21,24 +21,6 @@
       "field": "Platte Ridge Park Field 1 · Platte City MO"
     },
     {
-      "kid": "cameron",
-      "date": "2026-09-12",
-      "time": "4:00 PM",
-      "end": "5:45 PM",
-      "home": true,
-      "opp": "12U Icemen Wallraff",
-      "field": "1501 N 90th St, Kansas City KS"
-    },
-    {
-      "kid": "parker",
-      "date": "2026-09-12",
-      "time": "4:00 PM",
-      "end": "5:45 PM",
-      "home": true,
-      "opp": "11U Icemen Gominsky",
-      "field": "1501 N 90th St, Kansas City KS"
-    },
-    {
       "kid": "navy-football",
       "date": "2026-09-12",
       "time": "8:00 AM",
@@ -48,13 +30,40 @@
       "field": "Platte Ridge Park Field 1 · Platte City MO"
     },
     {
-      "kid": "parker",
-      "date": "2026-09-12",
-      "time": "8:00 PM",
-      "end": "9:45 PM",
+      "kid": "cameron",
+      "date": "2026-09-13",
+      "time": "2:00 PM",
+      "end": "3:30 PM",
       "home": true,
-      "opp": "KC Scrappers 10U",
+      "opp": "Kansas City Reign 12U",
       "field": "1501 N 90th St, Kansas City KS"
+    },
+    {
+      "kid": "dawson",
+      "date": "2026-09-13",
+      "time": "4:30 PM",
+      "end": "5:30 PM",
+      "home": true,
+      "opp": "KC Pilots",
+      "field": "9217 N Brighton Ave, Kansas City MO"
+    },
+    {
+      "kid": "dawson",
+      "date": "2026-09-13",
+      "time": "6:15 PM",
+      "end": "7:15 PM",
+      "home": true,
+      "opp": "Triple Play Sharks",
+      "field": "9217 N Brighton Ave, Kansas City MO"
+    },
+    {
+      "kid": "parker",
+      "date": "2026-09-13",
+      "time": "9:45 AM",
+      "end": "11:15 AM",
+      "home": true,
+      "opp": "Competitive Edge 11U - KT",
+      "field": "100 McDanield St, Bonner Springs KS"
     },
     {
       "kid": "navy-football",
