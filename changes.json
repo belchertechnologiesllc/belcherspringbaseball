@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-14T02:13:31.216Z",
+  "detected_at": "2026-12-15T08:04:28.928Z",
   "added": [],
   "removed": [
     {
@@ -28,42 +28,6 @@
       "home": true,
       "opp": "Smithville 1A",
       "field": "Platte Ridge Park Field 1 · Platte City MO"
-    },
-    {
-      "kid": "cameron",
-      "date": "2026-09-13",
-      "time": "2:00 PM",
-      "end": "3:30 PM",
-      "home": true,
-      "opp": "Kansas City Reign 12U",
-      "field": "1501 N 90th St, Kansas City KS"
-    },
-    {
-      "kid": "dawson",
-      "date": "2026-09-13",
-      "time": "4:30 PM",
-      "end": "5:30 PM",
-      "home": true,
-      "opp": "KC Pilots",
-      "field": "9217 N Brighton Ave, Kansas City MO"
-    },
-    {
-      "kid": "dawson",
-      "date": "2026-09-13",
-      "time": "6:15 PM",
-      "end": "7:15 PM",
-      "home": true,
-      "opp": "Triple Play Sharks",
-      "field": "9217 N Brighton Ave, Kansas City MO"
-    },
-    {
-      "kid": "parker",
-      "date": "2026-09-13",
-      "time": "9:45 AM",
-      "end": "11:15 AM",
-      "home": true,
-      "opp": "Competitive Edge 11U - KT",
-      "field": "100 McDanield St, Bonner Springs KS"
     },
     {
       "kid": "navy-football",
@@ -329,5 +293,86 @@
       "field": "The Landing · Liberty Parks & Rec"
     }
   ],
-  "modified": []
+  "modified": [
+    {
+      "old": {
+        "kid": "twins-basketball",
+        "date": "2027-01-09",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": false,
+        "opp": "Pense",
+        "field": "Lillian Schumacher Elementary School - LSES Court A"
+      },
+      "new": {
+        "kid": "twins-basketball",
+        "date": "2027-01-09",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": false,
+        "opp": "Chargers",
+        "field": "Lillian Schumacher Elementary School - LSES Court A"
+      }
+    },
+    {
+      "old": {
+        "kid": "parker-basketball",
+        "date": "2027-02-06",
+        "time": "11:30 AM",
+        "end": "12:30 PM",
+        "home": false,
+        "opp": "Carter",
+        "field": "Heritage Middle School - HMS North Gym"
+      },
+      "new": {
+        "kid": "parker-basketball",
+        "date": "2027-02-06",
+        "time": "11:30 AM",
+        "end": "12:30 PM",
+        "home": false,
+        "opp": "Penguins Arsenal",
+        "field": "Heritage Middle School - HMS North Gym"
+      }
+    },
+    {
+      "old": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-13",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": true,
+        "opp": "Williamson",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      },
+      "new": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-13",
+        "time": "6:30 PM",
+        "end": "7:30 PM",
+        "home": true,
+        "opp": "Red Lightning",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      }
+    },
+    {
+      "old": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-27",
+        "time": "10:30 AM",
+        "end": "11:30 AM",
+        "home": true,
+        "opp": "Chapman",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      },
+      "new": {
+        "kid": "dawson-basketball",
+        "date": "2027-02-27",
+        "time": "10:30 AM",
+        "end": "11:30 AM",
+        "home": true,
+        "opp": "Firehawks",
+        "field": "Lillian Schumacher Elementary School - LSES Court B"
+      }
+    }
+  ]
 }
