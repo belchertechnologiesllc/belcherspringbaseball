@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-19T15:37:49.066Z",
+  "detected_at": "2026-12-20T15:53:21.789Z",
   "added": [],
   "removed": [
     {
@@ -28,15 +28,6 @@
       "home": true,
       "opp": "Smithville 1A",
       "field": "Platte Ridge Park Field 1 · Platte City MO"
-    },
-    {
-      "kid": "cameron",
-      "date": "2026-09-18",
-      "time": "9:00 PM",
-      "end": "10:45 PM",
-      "home": true,
-      "opp": "Elks Baseball 12U",
-      "field": "1501 N 90th St, Kansas City KS"
     },
     {
       "kid": "navy-football",
@@ -75,6 +66,15 @@
       "opp": "Smithville 1B",
       "field": "Platte Ridge Park Field 2 · Platte City MO",
       "note": "Sunday game"
+    },
+    {
+      "kid": "cameron",
+      "date": "2026-09-20",
+      "time": "8:00 AM",
+      "end": "9:45 AM",
+      "home": true,
+      "opp": "Sluggers 12u",
+      "field": "100 McDanield St, Bonner Springs KS"
     },
     {
       "kid": "nora-softball",
