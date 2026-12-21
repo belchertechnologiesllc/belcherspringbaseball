@@ -65,24 +65,6 @@
     "note": "Sunday game"
   },
   {
-    "kid": "dawson",
-    "date": "2026-09-20",
-    "time": "4:30 PM",
-    "end": "5:30 PM",
-    "home": true,
-    "opp": "KC Bones",
-    "field": "9217 N Brighton Ave, Kansas City MO"
-  },
-  {
-    "kid": "dawson",
-    "date": "2026-09-20",
-    "time": "6:15 PM",
-    "end": "7:15 PM",
-    "home": true,
-    "opp": "816 Avengers",
-    "field": "9217 N Brighton Ave, Kansas City MO"
-  },
-  {
     "kid": "parker",
     "date": "2026-09-20",
     "time": "8:00 AM",
