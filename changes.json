@@ -1,5 +1,5 @@
 {
-  "detected_at": "2026-12-24T03:01:38.301Z",
+  "detected_at": "2026-12-26T20:41:58.868Z",
   "added": [],
   "removed": [
     {
@@ -77,22 +77,13 @@
       "field": "The Landing · Liberty Parks & Rec"
     },
     {
-      "kid": "cameron",
-      "date": "2026-09-23",
-      "time": "5:45 PM",
-      "end": "7:30 PM",
+      "kid": "dawson",
+      "date": "2026-09-26",
+      "time": "1:45 PM",
+      "end": "2:45 PM",
       "home": true,
-      "opp": "KC Natives 12U",
-      "field": "9217 N Brighton Ave, Kansas City MO"
-    },
-    {
-      "kid": "cameron",
-      "date": "2026-09-23",
-      "time": "8:00 PM",
-      "end": "9:45 PM",
-      "home": true,
-      "opp": "KC Natives 12U",
-      "field": "9217 N Brighton Ave, Kansas City MO"
+      "opp": "Bambitos Grey 7U",
+      "field": "8000 Monticello Rd, Shawnee KS"
     },
     {
       "kid": "nora-volleyball",
@@ -111,6 +102,15 @@
       "home": true,
       "opp": "Platte County 1A",
       "field": "Platte Ridge Park Field 2 · Platte City MO"
+    },
+    {
+      "kid": "dawson",
+      "date": "2026-09-26",
+      "time": "3:15 PM",
+      "end": "4:15 PM",
+      "home": true,
+      "opp": "KC Yard Goats",
+      "field": "8000 Monticello Rd, Shawnee KS"
     },
     {
       "kid": "gold-football",
